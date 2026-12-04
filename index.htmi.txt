@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>個人介紹 | 王小明</title>
+    <style>
+        /* 基礎設定 */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans TC", sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* 卡片容器 */
+        .profile-card {
+            background: #ffffff;
+            max-width: 600px;
+            width: 100%;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            text-align: center;
+            padding: 40px 30px;
+        }
+
+        /* 個人頭像 */
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #e0e7ff;
+            margin-bottom: 20px;
+        }
+
+        /* 姓名與職稱 */
+        h1 {
+            font-size: 28px;
+            color: #1e293b;
+            margin-bottom: 8px;
+        }
+        .title {
+            font-size: 16px;
+            color: #6366f1;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        /* 自我介紹文字 */
+        .bio {
+            font-size: 15px;
+            color: #475569;
+            margin-bottom: 30px;
+            text-align: left;
+            background: #f8fafc;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* 技能標籤 */
+        .skills-section {
+            margin-bottom: 30px;
+        }
+        .skills-section h2 {
+            font-size: 18px;
+            color: #1e293b;
+            margin-bottom: 12px;
+        }
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+        .skill-tag {
+            background-color: #e0e7ff;
+            color: #4338ca;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        /* 聯絡按鈕 */
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+        .btn {
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            transition: background-color 0.2s, transform 0.1s;
+        }
+        .btn:active {
+            transform: scale(0.98);
+        }
+        .btn-primary {
+            background-color: #6366f1;
+            color: #ffffff;
+        }
+        .btn-primary:hover {
+            background-color: #4f46e5;
+        }
+        .btn-outline {
+            border: 1px solid #cbd5e1;
+            color: #475569;
+        }
+        .btn-outline:hover {
+            background-color: #f1f5f9;
+        }
+    </style>
+</head>
+<body>
+
+    <main class="profile-card">
+        <!-- 頭像圖片（可替換為自己的照片網址或本地檔案路徑） -->
+        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Alex" alt="個人頭像" class="avatar">
+
+        <!-- 姓名與頭銜 -->
+        <h1>王小明 (Alex Wang)</h1>
+        <p class="title">前端工程師 / UI 設計愛好者</p>
+
+        <!-- 自我介紹 -->
+        <div class="bio">
+            <p>你好！我是一名熱愛網頁開發與介面設計的工程師。喜歡將複雜的問題轉化為簡潔、直覺的數位體驗。閒暇時喜歡攝影、喝手沖咖啡，以及探索新的技術工具。</p>
+        </div>
+
+        <!-- 技能專長 -->
+        <div class="skills-section">
+            <h2>專長與技能</h2>
+            <div class="skills">
+                <span class="skill-tag">HTML5 / CSS3</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">UI/UX 設計</span>
+                <span class="skill-tag">響應式網頁</span>
+                <span class="skill-tag">Git 版本控制</span>
+            </div>
+        </div>
+
+        <!-- 聯絡方式 -->
+        <div class="contact-links">
+            <a href="mailto:example@email.com" class="btn btn-primary">寄信給我</a>
+            <a href="https://github.com" target="_blank" class="btn btn-outline">GitHub</a>
+        </div>
+    </main>
+
+</body>
+</html>
